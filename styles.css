@@ -1,0 +1,147 @@
+body{
+    background-image:
+        linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)),
+        url("Kerala_Government_Secretariat\ \(1\).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar{
+    background-color: #003366;
+}
+
+.navbar-brand,
+.nav-link{
+    color: white ;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    color: #ffd700 ;
+}
+
+h1{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 50px;
+    color: #003366;
+}
+
+p{
+    text-align: center;
+    font-size: 22px;
+    color: black;
+}
+.hero{
+    text-align: center;
+    padding-top: 150px;
+}
+
+.hero h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero p{
+    font-size: 24px;
+}
+
+footer{
+    margin-top: auto;
+    padding: 0 ;
+}
+
+footer p{
+    font-size: 12px;
+    margin: 0;
+}
+
+.emblem{
+    width: 150px;
+    height: auto;
+    display: block;
+    margin:0 auto;
+}
+.about-heading{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 40px;
+    color: #0d0d0e;
+}
+.about-text{
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: justify;
+    font-size: 20px;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+    color: black;
+}
+.minister-heading{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 40px;
+    color: #0d0d0e;
+    font-family: Georgia, serif;
+}
+.card{
+    height: 100%;
+    transform scale(0.2);
+    transform-origin: top center;
+    margin-bottom: 30px;
+}
+.card-img-top{
+    height: 350px;
+    object-fit: cover;
+}
+.contact-card{
+    width: 70%;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contact-card p{
+    font-size: 18px;
+    text-align: left;
+    margin: 10px 0;
+}
+
+.contact-card h4{
+    color: #1c2329;
+    margin-bottom: 15px;
+}
+.contact-form{
+    width: 70%;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contact-form h4{
+    color: #1c2329;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea{
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-form button{
+    border-radius: 8px;
+    font-weight: bold;
+}
+.minister-text{
+    text-align: center;
+    font-size: 18px;
+    color: #050404;
+    margin-top: 10px;
+}
